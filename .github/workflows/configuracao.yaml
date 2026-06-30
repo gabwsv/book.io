@@ -1,0 +1,14 @@
+name: teste
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  aparecer_text_na_tela:
+    run-on: ubuntu-latest
+    steps:
+      - name: Aparecer texto na tela
+        run: echo "Olá, este é um texto de teste"
