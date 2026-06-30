@@ -8,7 +8,7 @@ on:
 
 jobs:
   aparecer_text_na_tela:
-    run-on: ubuntu-latest
+    runs-on: ubuntu-latest
     steps:
       - name: Aparecer texto na tela
         run: echo "Olá, este é um texto de teste"
